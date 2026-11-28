@@ -6,17 +6,28 @@
     </td>
   </tr>
 </table><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;pause=1100&amp;color=E76F76&amp;center=true&amp;vCenter=true&amp;width=700&amp;repeat=true&amp;lines=Obsessed+with+the+details.;Build.+Break.+Debug.+Refine.;AI%2FML+Engineer+in+the+making.;Never+settling+for+good+enough." alt="Animated typing introduction" />Engineering student · Python developer · Relentless AI/ML learner
-
 <a href="https://www.linkedin.com/in/ankit-kumar-634036379/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/Ankit-DEV0015"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<img src="https://komarev.com/ghpvc/?username=Ankit-DEV0015&label=Profile%20views&color=0e75b6&style=flat" alt="Profile view counter" /></div>🚀 About Me
-- 🎓 Pursuing a Bachelor of Engineering at CMR Institute of Technology (2024–2028).
-- 🐍 Working with Python and Java, and strengthening my software engineering fundamentals.
-- 🧠 Learning deep learning, generative AI, and agentic AI through courses, books, and hands-on projects.
-- 🛠️ Building PayPulse, an intelligent payment-failure recovery project.
-- 🎯 Interested in AI/ML internships, real-world engineering problems, and collaborative projects.
-- 🔥 My work ethic: The details matter. Own the mistakes. Keep refining until the work speaks for itself.
+<img src="https://komarev.com/ghpvc/?username=Ankit-DEV0015&label=Profile%20views&color=0e75b6&style=flat" alt="Profile view counter" /></div>
+🚀 About Me
+<table>
+  <tr>
+    <td width="74%" valign="middle">
+      <h3>Engineering student · Aspiring AI/ML engineer</h3>
+      <p>I build practical AI-powered applications and enjoy turning ideas into working software — from backend APIs and machine learning to full-stack applications.</p>
+      <p><strong>Currently building:</strong> PayPulse and PrepVault</p>
+      <p><strong>Currently learning:</strong> Deep Learning, Generative AI and Agentic AI</p>
+      <p><em>Build with purpose. Refine with discipline.</em></p>
+    </td>
+    <td width="26%" align="center" valign="middle">
+      <a href="https://github.com/Ankit-DEV0015"><img width="145" src="https://avatars.githubusercontent.com/u/171824031?v=4" alt="Ankit Kumar" /></a>
+      <br /><strong>Ankit Kumar</strong>
+      <br /><sub>AI/ML · Full-Stack</sub>
+    </td>
+  </tr>
+</table>
 💫 A Little More About Me
+```python
 class AnkitKumar:
     def __init__(self):
         self.role = "Engineering student & aspiring AI/ML engineer"
@@ -24,9 +35,9 @@ class AnkitKumar:
         self.learning = ["Deep Learning", "Generative AI", "Agentic AI"]
         self.building = "PayPulse"
         self.philosophy = "Obsess over the craft. Build, break, refine, repeat."
-
     def current_goal(self):
         return "Turn useful ideas into well-engineered projects."
+```
 🛠️ Tech Stack
 Languages and developer tools
 <p>
@@ -34,16 +45,41 @@ Languages and developer tools
 </p>
 Currently exploring: Machine Learning · Deep Learning · Scikit-learn · Generative AI · RAG · LangChain · Ollama
 🚧 Projects & Experiments
-💳 PayPulse — Intelligent Payment Failure Recovery Engine
-Status: In development
-
-Exploring how machine learning and decision rules could help a payment platform estimate the likelihood of successful recovery after a failed transaction, suggest retry timing, and avoid unnecessary retry attempts.
-🆘 Emergency Buddy App
-A student project focused on making emergency assistance features easier to access.
-🖐️ MotionVoice — Gesture-to-Speech Communication
-Status: Planned
-
-An accessibility-focused concept exploring how motion or gesture recognition could translate limited movements into useful spoken messages.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01 / <a href="https://github.com/Ankit-DEV0015/PayPulse">PayPulse</a></h3>
+      <p>Intelligent payment failure recovery engine that uses machine learning to estimate recovery likelihood and recommend retry strategies.</p>
+      <p><sub><strong>FINTECH · MACHINE LEARNING</strong></sub></p>
+      <p><code>Python</code> <code>FastAPI</code> <code>React</code></p>
+      <p><a href="https://github.com/Ankit-DEV0015/PayPulse">Explore repository →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 / <a href="https://github.com/theashwinikumar/PrepVault">PrepVault</a></h3>
+      <p>A collaborative placement preparation platform with company-wise questions, study resources and administrative tools.</p>
+      <p><sub><strong>EDTECH · FULL-STACK</strong></sub></p>
+      <p><code>JavaScript</code> <code>React</code></p>
+      <p><a href="https://github.com/theashwinikumar/PrepVault">Explore repository →</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>03 / <a href="https://github.com/Ankit-DEV0015/Agentic-Ai-Class">Agentic AI Class</a></h3>
+      <p>A learning repository for exploring agentic AI concepts and practicing Python.</p>
+      <p><sub><strong>AI · LEARNING LAB</strong></sub></p>
+      <p><code>Python</code> <code>Agentic AI</code></p>
+      <p><a href="https://github.com/Ankit-DEV0015/Agentic-Ai-Class">Explore repository →</a></p>
+    </td>
+    <td valign="top">
+      <h3>04 / <a href="https://github.com/Ankit-DEV0015/Chai_code_Full-stack-generative-and-Agentic-AI-with-python">Generative &amp; Agentic AI Lab</a></h3>
+      <p>Course exercises and hands-on practice in full-stack generative and agentic AI using Python.</p>
+      <p><sub><strong>GENERATIVE AI · EXPERIMENTS</strong></sub></p>
+      <p><code>Python</code> <code>Generative AI</code></p>
+      <p><a href="https://github.com/Ankit-DEV0015/Chai_code_Full-stack-generative-and-Agentic-AI-with-python">Explore repository →</a></p>
+    </td>
+  </tr>
+</table>
+<p align="center"><a href="https://github.com/Ankit-DEV0015?tab=repositories">View all repositories →</a></p>
 🎯 Current Focus
 ```mermaid
 flowchart LR
@@ -53,12 +89,18 @@ flowchart LR
 ```
 Alongside this path, I'm studying agentic AI and practicing software development by building end-to-end projects.
 📊 GitHub Activity
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ankit-DEV0015&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ankit-DEV0015&layout=compact&theme=tokyonight&hide_border=true" alt="Most-used repository languages" />
-</div>🤝 Let's Connect
+<p align="center">
+  <a href="https://github.com/Ankit-DEV0015">
+    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ankit-DEV0015&amp;bg_color=0B0F1A&amp;color=FFE5E8&amp;line=E76F76&amp;point=F28CA0&amp;area=true&amp;area_color=8E2D3E&amp;hide_border=true&amp;custom_title=Service%20Log%20%7C%20GitHub%20Activity" alt="GitHub contribution activity graph in burgundy and midnight navy" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/Ankit-DEV0015">View my GitHub contributions →</a>
+  <br /><sub>Every commit is a chance to improve the craft.</sub>
+</p>
+🤝 Let's Connect
 I'm happy to connect with developers, researchers, and teams working on practical AI projects.
-- 💼 LinkedIn
-- 💻 GitHub
+💼 LinkedIn
+💻 GitHub
 <div align="center">Curious. Consistent. Always building.
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=110&amp;color=0:0B0F1A,50:17263D,100:8E2D3E&amp;section=footer" alt="Gradient wave footer" /></div>
