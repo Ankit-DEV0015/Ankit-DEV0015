@@ -1,6 +1,7 @@
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=260&amp;color=0:0B0F1A,50:17263D,100:8E2D3E&amp;section=header&amp;text=ANKIT%20KUMAR&amp;fontFamily=Montserrat&amp;fontSize=79&amp;fontColor=FFF9F5&amp;fontAlignY=37&amp;stroke=F28CA0&amp;strokeWidth=1&amp;desc=OBSESSED%20WITH%20THE%20CRAFT&amp;descAlignY=64&amp;descSize=19&amp;descColor=FFE5E8&amp;animation=scaleIn" alt="Animated editorial-style wordmark: ANKIT KUMAR — Obsessed with the craft" />
 </div>
+
 <table align="center">
   <tr>
     <td align="center">
@@ -9,16 +10,21 @@
     </td>
   </tr>
 </table>
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;pause=1100&amp;color=E76F76&amp;center=true&amp;vCenter=true&amp;width=700&amp;repeat=true&amp;lines=Obsessed+with+the+details.;Build.+Break.+Debug.+Refine.;AI%2FML+Engineer+in+the+making.;Never+settling+for+good+enough." alt="Animated typing introduction" />
 </p>
+
 <p align="center"><strong>Engineering student · Python developer · Relentless AI/ML learner</strong></p>
+
 <p align="center">
 <a href="https://www.linkedin.com/in/ankit-kumar-634036379/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/Ankit-DEV0015"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 <img src="https://komarev.com/ghpvc/?username=Ankit-DEV0015&label=Profile%20views&color=0e75b6&style=flat" alt="Profile view counter" />
 </p>
-🚀 About Me
+
+## 🚀 About Me
+
 <table>
   <tr>
     <td width="74%" valign="middle">
@@ -35,7 +41,9 @@
     </td>
   </tr>
 </table>
-💫 A Little More About Me
+
+### 💫 A Little More About Me
+
 ```python
 class AnkitKumar:
     def __init__(self):
@@ -48,13 +56,19 @@ class AnkitKumar:
     def current_goal(self):
         return "Turn useful ideas into well-engineered projects."
 ```
-🛠️ Tech Stack
-Languages and developer tools
+
+## 🛠️ Tech Stack
+
+**Languages and developer tools**
+
 <p>
   <img src="https://skillicons.dev/icons?i=python,java,c,mysql,git,github,vscode,flask&perline=8" alt="Python, Java, C, MySQL, Git, GitHub, VS Code, Flask" />
 </p>
-Currently exploring: Machine Learning · Deep Learning · Scikit-learn · Generative AI · RAG · LangChain · Ollama
-🚧 Projects & Experiments
+
+**Currently exploring:** Machine Learning · Deep Learning · Scikit-learn · Generative AI · RAG · LangChain · Ollama
+
+## 🚧 Projects & Experiments
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -89,42 +103,58 @@ Currently exploring: Machine Learning · Deep Learning · Scikit-learn · Genera
     </td>
   </tr>
 </table>
+
 <p align="center"><a href="https://github.com/Ankit-DEV0015?tab=repositories">View all repositories →</a></p>
-🎯 Current Focus
+
+## 🎯 Current Focus
+
 ```mermaid
 flowchart LR
     A[Python fundamentals] --> B[Machine Learning]
     B --> C[Deep Learning]
     C --> D[AI-powered apps]
 ```
+
 Alongside this path, I'm studying agentic AI and practicing software development by building end-to-end projects.
-📊 GitHub Activity
-🔥 Contribution Streak
+
+## 📊 GitHub Activity
+
+### 🔥 Contribution Streak
+
 <p align="center">
   <a href="https://github.com/Ankit-DEV0015">
-    <img width="100%" src="https://streak-stats.demolab.com/?user=Ankit-DEV0015&amp;theme=dark&amp;background=0B0F1A&amp;border=303B4E&amp;stroke=303B4E&amp;ring=E76F76&amp;fire=F28CA0&amp;currStreakNum=FFF9F5&amp;currStreakLabel=E76F76&amp;sideNums=FFF9F5&amp;sideLabels=FFE5E8&amp;dates=B8AEB8" alt="Total contributions, current streak and longest streak" />
+    <img width="100%" src="https://streak-stats.demolab.com/?user=Ankit-DEV0015&amp;theme=dark&amp;background=0B0F1A&amp;border=303B4E&amp;stroke=303B4E&amp;ring=39D353&amp;fire=39D353&amp;currStreakNum=E6EDF3&amp;currStreakLabel=39D353&amp;sideNums=E6EDF3&amp;sideLabels=C9D1D9&amp;dates=8B949E" alt="Total contributions, current streak and longest streak" />
   </a>
 </p>
-🗓️ Contribution Calendar
+
+### 🗓️ Contribution Calendar
+
 <p align="center">
   <a href="https://github.com/Ankit-DEV0015#js-contribution-activity">
-    <img width="100%" src="https://ghchart.rshah.org/8E2D3E/Ankit-DEV0015" alt="GitHub contribution calendar showing daily activity over the past year" />
+    <img width="100%" src="https://ghchart.xqsit94.in/dark:default/Ankit-DEV0015" alt="GitHub contribution calendar in green on a dark background" />
   </a>
 </p>
-📈 Contribution Activity Graph
+
+### 📈 Contribution Activity Graph
+
 <p align="center">
   <a href="https://github.com/Ankit-DEV0015">
-    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ankit-DEV0015&amp;bg_color=0B0F1A&amp;color=FFE5E8&amp;line=E76F76&amp;point=F28CA0&amp;area=true&amp;area_color=8E2D3E&amp;hide_border=true&amp;custom_title=Service%20Log%20%7C%20GitHub%20Activity" alt="GitHub contribution activity graph in burgundy and midnight navy" />
+    <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Ankit-DEV0015&amp;bg_color=0D1117&amp;color=C9D1D9&amp;title_color=39D353&amp;line=39D353&amp;point=56D364&amp;area=true&amp;area_color=196C2E&amp;hide_border=true&amp;custom_title=Contribution%20Activity" alt="GitHub contribution activity graph in green" />
   </a>
 </p>
 <p align="center">
   <a href="https://github.com/Ankit-DEV0015">View my GitHub contributions →</a>
   <br /><sub>Every commit is a chance to improve the craft.</sub>
 </p>
-🤝 Let's Connect
+
+## 🤝 Let's Connect
+
 I'm happy to connect with developers, researchers, and teams working on practical AI projects.
-💼 LinkedIn
-💻 GitHub
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/ankit-kumar-634036379/)
+- 💻 [GitHub](https://github.com/Ankit-DEV0015)
+
 <div align="center">
   <p><strong>Curious. Consistent. Always building.</strong></p>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=110&amp;color=0:0B0F1A,50:17263D,100:8E2D3E&amp;section=footer" alt="Gradient wave footer" /></div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=110&amp;color=0:0B0F1A,50:17263D,100:8E2D3E&amp;section=footer" alt="Gradient wave footer" />
+</div>
