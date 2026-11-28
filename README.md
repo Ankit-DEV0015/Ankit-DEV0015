@@ -1,14 +1,23 @@
-<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=260&amp;color=0:0B0F1A,50:17263D,100:8E2D3E&amp;section=header&amp;text=ANKIT%20KUMAR&amp;fontFamily=Montserrat&amp;fontSize=79&amp;fontColor=FFF9F5&amp;fontAlignY=37&amp;stroke=F28CA0&amp;strokeWidth=1&amp;desc=OBSESSED%20WITH%20THE%20CRAFT&amp;descAlignY=64&amp;descSize=19&amp;descColor=FFE5E8&amp;animation=scaleIn" alt="Animated editorial-style wordmark: ANKIT KUMAR — Obsessed with the craft" /><table align="center">
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=260&amp;color=0:0B0F1A,50:17263D,100:8E2D3E&amp;section=header&amp;text=ANKIT%20KUMAR&amp;fontFamily=Montserrat&amp;fontSize=79&amp;fontColor=FFF9F5&amp;fontAlignY=37&amp;stroke=F28CA0&amp;strokeWidth=1&amp;desc=OBSESSED%20WITH%20THE%20CRAFT&amp;descAlignY=64&amp;descSize=19&amp;descColor=FFE5E8&amp;animation=scaleIn" alt="Animated editorial-style wordmark: ANKIT KUMAR — Obsessed with the craft" />
+</div>
+<table align="center">
   <tr>
     <td align="center">
       <h2>🔥 I DON'T JUST WRITE CODE.<br />I OBSESS OVER THE CRAFT. 🔥</h2>
       <p><strong>Think Carmy from <em>The Bear</em> — except my kitchen is a terminal.</strong></p>
     </td>
   </tr>
-</table><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;pause=1100&amp;color=E76F76&amp;center=true&amp;vCenter=true&amp;width=700&amp;repeat=true&amp;lines=Obsessed+with+the+details.;Build.+Break.+Debug.+Refine.;AI%2FML+Engineer+in+the+making.;Never+settling+for+good+enough." alt="Animated typing introduction" />Engineering student · Python developer · Relentless AI/ML learner
+</table>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;pause=1100&amp;color=E76F76&amp;center=true&amp;vCenter=true&amp;width=700&amp;repeat=true&amp;lines=Obsessed+with+the+details.;Build.+Break.+Debug.+Refine.;AI%2FML+Engineer+in+the+making.;Never+settling+for+good+enough." alt="Animated typing introduction" />
+</p>
+<p align="center"><strong>Engineering student · Python developer · Relentless AI/ML learner</strong></p>
+<p align="center">
 <a href="https://www.linkedin.com/in/ankit-kumar-634036379/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/Ankit-DEV0015"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<img src="https://komarev.com/ghpvc/?username=Ankit-DEV0015&label=Profile%20views&color=0e75b6&style=flat" alt="Profile view counter" /></div>
+<img src="https://komarev.com/ghpvc/?username=Ankit-DEV0015&label=Profile%20views&color=0e75b6&style=flat" alt="Profile view counter" />
+</p>
 🚀 About Me
 <table>
   <tr>
@@ -35,6 +44,7 @@ class AnkitKumar:
         self.learning = ["Deep Learning", "Generative AI", "Agentic AI"]
         self.building = "PayPulse"
         self.philosophy = "Obsess over the craft. Build, break, refine, repeat."
+
     def current_goal(self):
         return "Turn useful ideas into well-engineered projects."
 ```
@@ -89,6 +99,19 @@ flowchart LR
 ```
 Alongside this path, I'm studying agentic AI and practicing software development by building end-to-end projects.
 📊 GitHub Activity
+🔥 Contribution Streak
+<p align="center">
+  <a href="https://github.com/Ankit-DEV0015">
+    <img width="100%" src="https://streak-stats.demolab.com/?user=Ankit-DEV0015&amp;theme=dark&amp;background=0B0F1A&amp;border=303B4E&amp;stroke=303B4E&amp;ring=E76F76&amp;fire=F28CA0&amp;currStreakNum=FFF9F5&amp;currStreakLabel=E76F76&amp;sideNums=FFF9F5&amp;sideLabels=FFE5E8&amp;dates=B8AEB8" alt="Total contributions, current streak and longest streak" />
+  </a>
+</p>
+🗓️ Contribution Calendar
+<p align="center">
+  <a href="https://github.com/Ankit-DEV0015#js-contribution-activity">
+    <img width="100%" src="https://ghchart.rshah.org/8E2D3E/Ankit-DEV0015" alt="GitHub contribution calendar showing daily activity over the past year" />
+  </a>
+</p>
+📈 Contribution Activity Graph
 <p align="center">
   <a href="https://github.com/Ankit-DEV0015">
     <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ankit-DEV0015&amp;bg_color=0B0F1A&amp;color=FFE5E8&amp;line=E76F76&amp;point=F28CA0&amp;area=true&amp;area_color=8E2D3E&amp;hide_border=true&amp;custom_title=Service%20Log%20%7C%20GitHub%20Activity" alt="GitHub contribution activity graph in burgundy and midnight navy" />
@@ -102,5 +125,6 @@ Alongside this path, I'm studying agentic AI and practicing software development
 I'm happy to connect with developers, researchers, and teams working on practical AI projects.
 💼 LinkedIn
 💻 GitHub
-<div align="center">Curious. Consistent. Always building.
+<div align="center">
+  <p><strong>Curious. Consistent. Always building.</strong></p>
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=110&amp;color=0:0B0F1A,50:17263D,100:8E2D3E&amp;section=footer" alt="Gradient wave footer" /></div>
